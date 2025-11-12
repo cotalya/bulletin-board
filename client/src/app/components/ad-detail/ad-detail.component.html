@@ -1,0 +1,40 @@
+<div class="ad-detail" *ngIf="ad">
+  <h1 class="title">{{ ad.title }}</h1>
+
+  <div class="image-container" *ngIf="ad.image">
+    <img [src]="ad.image" alt="Ad image" />
+  </div>
+
+  
+  <p class="category">
+    <strong>Category:</strong> {{ ad.category }}
+  </p>
+  <p class="price" *ngIf="ad.price">
+    <strong>Price:</strong> {{ ad.price }} $
+  </p>
+
+
+  <div class="description">
+    <strong>Description:</strong>
+    <p>{{ ad.description }}</p>
+  </div>
+
+
+    <div class="location" *ngIf="ad.latitude && ad.longitude">
+    <strong>Location:</strong>
+    <a
+      [href]="'https://www.google.com/maps?q=' + ad.latitude + ',' + ad.longitude"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="map-link"
+    >
+       View on Google Maps
+    </a>
+  </div>
+
+
+  <div class="actions" *ngIf="userId() === ad.ownerId">
+    <a [routerLink]="['/edit', ad.id]" class="edit"> Edit</a>
+    <button (click)="delete()" class="delete"> Delete</button>
+  </div>
+</div>

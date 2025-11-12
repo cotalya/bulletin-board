@@ -1,0 +1,35 @@
+<div class="filters">
+
+   <select [(ngModel)]="category" (change)="filter()">
+    <option value="">All categories</option>
+    <option value="Buy & Sell">Buy & Sell</option>
+    <option value="Rent">Rent</option>
+    <option value="Event">Event</option>
+    <option value="Travel">Travel</option>
+  </select>
+  <input [(ngModel)]="query" placeholder="Search ads..." />
+
+  <button (click)="filter()">Search</button>
+
+
+</div>
+
+<div class="ads-grid">
+  <div *ngFor="let ad of filtered" class="ad-card" [ngClass]="categoryClass(ad.category)">
+    <img *ngIf="ad.image" [src]="ad.image" alt="{{ ad.title }}" class="ad-image" />
+    <a [routerLink]="['/ads', ad.id]" class="title">{{ ad.title }}</a>
+    <p class="category">{{ ad.category }} • {{ ad.price }} ₪</p>
+    <a
+    *ngIf="ad.latitude && ad.longitude"
+    [href]="'https://maps.google.com/?q=' + ad.latitude + ',' + ad.longitude"
+    target="_blank"
+    class="location"
+    >
+         View on map
+    </a>
+    <div class="actions" *ngIf="isMine(ad)">
+      <a [routerLink]="['/edit', ad.id]" class="edit">Edit</a>
+      <button (click)="remove(ad)" class="delete">Delete</button>
+    </div>
+  </div>
+</div>

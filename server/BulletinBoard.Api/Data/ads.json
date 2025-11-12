@@ -1,0 +1,51 @@
+[
+  {
+    "id": "1",
+    "title": "\u05D3\u05D9\u05E8\u05D4 \u05DC\u05D4\u05E9\u05DB\u05E8\u05D4 \u05D1\u05DE\u05E8\u05DB\u05D6 \u05EA\u05F4\u05D0",
+    "description": "",
+    "category": "Rent",
+    "price": 6200,
+    "image": null,
+    "createdAt": "2025-01-10T12:00:00Z",
+    "ownerId": "demo1",
+    "latitude": 34.4731,
+    "longitude": 32.0428
+  },
+  {
+    "id": "2",
+    "title": "\u05D0\u05D5\u05E4\u05E0\u05D9\u05D9\u05DD \u05DC\u05DE\u05DB\u05D9\u05E8\u05D4",
+    "description": "",
+    "category": "Buy \u0026 Sell",
+    "price": 900,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtVaOg7uao-_vTw3WMW-AQ9bAxiODD7V8qgg\u0026s",
+    "createdAt": "2025-02-01T09:30:00Z",
+    "ownerId": "demo2",
+    "latitude": 32.09125711329413,
+    "longitude": 34.771924597697144
+ 
+  },
+  {
+    "id": "3",
+    "title": "\u05D0\u05D9\u05E8\u05D5\u05E2 \u05E7\u05D4\u05D9\u05DC\u05EA\u05D9 \u05D1\u05E4\u05D0\u05E8\u05E7",
+    "description": "",
+    "category": "Event",
+    "price": 0,
+    "image": null,
+    "createdAt": "2025-03-12T15:00:00Z",
+    "ownerId": "demo3",
+    "latitude": 34.4731,
+    "longitude": 32.0428
+  },
+  {
+    "id": "1bc6078b-66c5-4a71-8bad-13c1cf9cd99d",
+    "title": "knskjdb",
+    "description": "sdjjadh",
+    "category": "Event",
+    "price": 0,
+    "image": null,
+    "createdAt": "2025-11-12T14:40:38.4936453Z",
+    "ownerId": "39a8f4d8-351f-4d62-ac7a-adb8b71b2d0d",
+    "latitude": 41,
+    "longitude": 23
+  }
+]

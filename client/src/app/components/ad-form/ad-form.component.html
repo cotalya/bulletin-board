@@ -1,0 +1,64 @@
+<form (ngSubmit)="save()" #f="ngForm">
+  <h2>{{ isEdit ? 'Edit Ad' : 'Create New Ad' }}</h2>
+
+  <label>
+    Title
+    <input [(ngModel)]="model.title" name="title" required placeholder="Enter title..." />
+  </label>
+
+  <label>
+    Description
+    <textarea [(ngModel)]="model.description" name="description" rows="4" placeholder="Describe your ad..." required></textarea>
+  </label>
+
+  <label>
+    Category
+    <select [(ngModel)]="model.category" name="category">
+      <option value="">Select category...</option>
+      <option>Buy & Sell</option>
+      <option>Rent</option>
+      <option>Event</option>
+      <option>Travel</option>
+    </select>
+  </label>
+
+  <label>
+    Price
+    <input type="number" [(ngModel)]="model.price" name="price" placeholder="Optional..." />
+  </label>
+
+  <label>
+  Location (optional)
+  <button type="button" (click)="detectLocation()"> Use my location</button>
+</label>
+
+<div class="coords">
+    <input
+        type="number"
+        [(ngModel)]="model.latitude"
+        name="latitude"
+        placeholder="Latitude"
+        step="any"
+    />
+    <input
+        type="number"
+        [(ngModel)]="model.longitude"
+        name="longitude"
+        placeholder="Longitude"
+        step="any"
+    />
+ </div>
+  <label>
+    Image
+    <input type="file" (change)="onFileSelected($event)" accept="image/*" />
+  </label>
+
+  <div *ngIf="model.image" class="preview">
+    <img [src]="model.image" alt="Preview" />
+  </div>
+
+  <div class="actions">
+    <button type="submit">{{ isEdit ? 'Update' : 'Publish' }}</button>
+    <button type="button" class="cancel" routerLink="/">Cancel</button>
+  </div>
+</form>

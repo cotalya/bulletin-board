@@ -1,0 +1,11 @@
+/* You can add global styles to this file, and also import other style files */
+:root{font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif}
+body{margin:0;padding:0;}
+app-header + *{display:block; padding: 0 16px}
+input, textarea, button{font:inherit;padding:6px 8px}
+button{cursor:pointer}
+.container{
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
